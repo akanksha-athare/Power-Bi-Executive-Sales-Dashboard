@@ -9,7 +9,7 @@ The dashboard helps business stakeholders monitor revenue, profitability, sales 
 
  Dashboard Preview
 
-![Executive Sales Dashboard](sales Dashboard.png)
+![Executive Sales Dashboard](sales_Dashboard.png)
 
  Project Objectives
 Analyze overall sales and revenue performance.
