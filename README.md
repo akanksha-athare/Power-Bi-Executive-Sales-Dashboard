@@ -21,7 +21,7 @@ Executive-Sales-Dashboard/
 
  Executive Sales Dashboard | Power BI
 
-![Executive Sales Dashboard](Images/Executive_Sales_Dashboard.png)
+![Executive Sales Dashboard](Executive_Sales_Dashboard.png)
 
  Project Objectives
 
