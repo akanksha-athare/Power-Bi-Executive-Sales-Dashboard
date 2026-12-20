@@ -1,90 +1,77 @@
-Executive Sales Dashboard | Power BI
-Project Overview
+📊 Executive Sales Dashboard – Power BI
 
-The Executive Sales Dashboard is an interactive business intelligence project developed using Microsoft Power BI.
-The dashboard provides an overview of business sales performance by analyzing revenue, gross profit, gross margin, quantity sold, orders, product categories, sales channels, and country-wise revenue.
-The primary objective of this project is to transform sales information into meaningful business insights that support data-driven decision-making.
-Dashboard Preview
+ Project Overview
 
-Executive Sales Dashboard
+The Executive Sales Dashboard is an interactive Power BI project designed to analyse sales performance and provide meaningful business insights through visualizations and key performance indicators (KPIs).
 
-Key Performance Indicators (KPIs)
-KPI	Value
-Total Revenue	645.22K
-Total Gross Profit	296.38K
-Gross Margin	45.94%
-Total Quantity Sold	6,698
-Total Orders	2,707
-Dashboard Features
+The dashboard presents revenue, profit, product categories, country-wise performance and sales channel comparisons in a single view.
 
-The dashboard includes the following visualizations:
+ Project Objectives
 
-Monthly Revenue and Profit – Compares monthly revenue and gross profit.
-Top 5 Countries by Revenue – Identifies the highest-performing countries.
-Bottom 5 Countries by Revenue – Highlights countries with lower revenue.
-Monthly Units Sold – Analyzes monthly sales quantity trends.
-Product Category by Revenue – Shows the revenue contribution of product categories.
-Sales Channel Revenue Comparison – Compares revenue generated through different sales channels.
-Interactive Filters
+- Analyse overall sales performance.
+- Track monthly revenue and profit trends.
+- Identify top and bottom-performing countries.
+- Understand product category performance.
+- Compare revenue across different sales channels.
+- Monitor monthly units sold.
 
-The dashboard includes the following slicers:
+ Dashboard Features
 
-Quarter
-Month Name
-Product Category
-Country
+1. Key Performance Indicators (KPIs)
 
-These filters allow users to explore sales performance across different business dimensions.
+- Total Revenue
+- Total Gross Profit
+- Gross Margin
+- Total Quantity
+- Total Orders
 
-Key Business Insights Based on the dashboard:
+2. Sales Analysis
 
-Total revenue is approximately 645.22K.
-Total gross profit is approximately 296.38K.
-Gross margin stands at 45.94%.
-The United Kingdom is the leading country in the displayed top-five revenue comparison, with approximately 74K.
-Germany follows with approximately 70K in revenue.
-November records the highest monthly units sold, at 702 units.
-Online sales account for approximately 40.34% of the displayed sales channel revenue.
-Camping contributes approximately 28.36% of the displayed product category revenue.
+- Month-wise Revenue and Profit Analysis
+- Monthly Units Sold Trends
 
-Tools and Technologies:
+3. Country-wise Analysis
 
-Microsoft Power BI
-Power Query
-DAX
-Data Visualization
-Business Intelligence
-GitHub
-Repository Structure
-text
-power-bi-executive-sales-dashboard/
-│
-├── Dashboard/
-│   ├── Executive_Sales_Dashboard.pbix
-│  
-│
-├── Dataset/
-│   ├── sales_Data.xlsx
-│  
-│
-├── Screenshots/
-│   └── sales dashboard.png
-│
+- Top 5 Countries by Revenue
+- Bottom 5 Countries by Revenue
 
-├── README.md
-└── .gitignore
+4. Product Analysis
+
+- Product Category Revenue Comparison
+
+5. Sales Channel Analysis
+
+- Revenue Comparison Across Sales Channels
+
+6. Interactive Filters
+
+- Quarter
+- Product Category
+- Country
+
+ Tools & Technologies
+
+- Microsoft Power BI – Dashboard creation and visualization
+- Data Analysis – Analysing sales performance
+- Data Visualization – Presenting business insights
 
 
-The project aims to help business stakeholders:
+ Key Learnings
 
-Monitor overall sales performance.
-Evaluate profitability.
-Identify high-performing countries.
-Understand monthly sales trends.
-Compare product category performance.
-Analyze sales channel contributions.
-Author
-Akanksha Athare
+Through this project, I improved my understanding of:
 
-Data Analytics | Business Intelligence | Power BI
+- Creating interactive dashboards in Power BI.
+- Designing and analysing KPIs.
+- Building different types of visualizations.
+- Identifying business trends and performance patterns.
+- Presenting data in a clear and meaningful way.
 
+ Conclusion
+
+This project demonstrates how data visualization can transform sales data into meaningful business insights and support better decision-making.
+
+---
+
+Created as part of my Data Analytics learning journey.
+
+⭐ If you find this project interesting, feel free to explore my repository!
