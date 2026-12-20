@@ -9,7 +9,7 @@ The dashboard helps business stakeholders monitor revenue, profitability, sales 
 
  Dashboard Preview
 
-!Executive Sales Dashboard
+![Executive Sales Dashboard](sales Dashboard.png)
 
  Project Objectives
 Analyze overall sales and revenue performance.
@@ -90,13 +90,13 @@ Executive-Sales-Dashboard/
 │
 ├── README.md
 │
-├── Dataset/
+├──
 │   └── Sales_Data.xlsx
 │
-├── PowerBI/
+├── 
 │   └── Executive_Sales_Dashboard.pbix
 │
-└── Images/
+└──
     └── Executive_Sales_Dashboard.png
 
 How to Use This Project
