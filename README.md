@@ -6,6 +6,10 @@ The Executive Sales Dashboard is an interactive Power BI project designed to ana
 
 The dashboard presents revenue, profit, product categories, country-wise performance and sales channel comparisons in a single view.
 
+ Executive Sales Dashboard | Power BI
+
+![Executive Sales Dashboard](Screenshots/executive_sales_dashboard.png)
+
  Project Objectives
 
 - Analyse overall sales performance.
